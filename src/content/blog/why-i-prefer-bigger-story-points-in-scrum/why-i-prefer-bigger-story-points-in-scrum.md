@@ -15,7 +15,8 @@ When I first got into Scrum, story points seemed a bit mysterious. Why Fibonacci
 
 Now before you roll your eyes or think I've lost my mind, let me explain why I genuinely prefer working with larger story points and how it actually helps my teams.
 
-> [!IMPORTANT] > **Disclaimer:** I don't like Scrum, not as a problem with Scrum itself but it needs expertise, an aligned team, and constant care that are not that easy to find. I will definitely let you know if I ever find that.
+> [!IMPORTANT]
+> **Disclaimer:** I don't like Scrum, not as a problem with Scrum itself but it needs expertise, an aligned team, and constant care that are not that easy to find. I will definitely let you know if I ever find that.
 
 ## Bigger numbers, bigger questions!
 
