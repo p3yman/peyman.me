@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title desc" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" text-anchor="middle" fill="#111827">
+  <title id="title">How SESSION_DRIVER affects the Devices page</title>
+  <desc id="desc">Locally, database sessions populate the sessions table and Devices shows “This device”. In production, Cloud injected cookie, leaving zero rows and “No active sessions found.” Setting the driver to database restored the rows and “This device”.</desc>
+  <rect x="1" y="1" width="718" height="398" rx="18" fill="white" stroke="#e5e7eb"/>
+  <g font-weight="600">
+    <text x="90" y="44">Place</text>
+    <text x="275" y="44" font-family="ui-monospace, Menlo, monospace">SESSION_DRIVER</text>
+    <text x="444" y="32" font-family="ui-monospace, Menlo, monospace">sessions</text>
+    <text x="444" y="53">table</text>
+    <text x="611.5" y="44">Devices page</text>
+  </g>
+
+  <defs>
+    <g id="row">
+      <rect x="16" width="688" height="96" rx="12" fill="white" stroke="#e5e7eb"/>
+      <path d="M519 0H692Q704 0 704 12V84Q704 96 692 96H519Z"/>
+      <path d="M165 48h14m-6-6 6 6-6 6M370 48h14m-6-6 6 6-6 6M504 48h14m-6-6 6 6-6 6" fill="none" stroke="#6b7280" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0 72)">
+    <use href="#row" fill="#dcfce7"/>
+    <text x="90" y="55" font-weight="600">Local</text>
+    <text x="275" y="55" font-family="ui-monospace, Menlo, monospace" font-size="20" fill="#1d4ed8">database</text>
+    <text x="444" y="55">has rows</text>
+    <text x="611.5" y="55" font-size="20" font-weight="600" fill="#15803d">This device</text>
+  </g>
+
+  <g transform="translate(0 180)">
+    <use href="#row" fill="#fee2e2"/>
+    <text x="90" y="42" font-weight="600">Production,</text>
+    <text x="90" y="67">before</text>
+    <text x="275" y="31" font-family="ui-monospace, Menlo, monospace" font-size="20" fill="#1d4ed8">cookie</text>
+    <text x="275" y="55" fill="#6b7280">injected by</text>
+    <text x="275" y="77" fill="#6b7280">Cloud</text>
+    <text x="444" y="55">0 rows</text>
+    <g fill="#b91c1c" font-weight="600">
+      <text x="611.5" y="42">No active</text>
+      <text x="611.5" y="67">sessions found.</text>
+    </g>
+  </g>
+
+  <g transform="translate(0 288)">
+    <use href="#row" fill="#dcfce7"/>
+    <text x="90" y="42" font-weight="600">Production,</text>
+    <text x="90" y="67">after</text>
+    <text x="275" y="42" font-family="ui-monospace, Menlo, monospace" font-size="20" fill="#1d4ed8">database</text>
+    <text x="275" y="67" fill="#6b7280">set by me</text>
+    <text x="444" y="55">has rows</text>
+    <text x="611.5" y="55" font-size="20" font-weight="600" fill="#15803d">This device</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="title desc" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" text-anchor="middle" fill="#111827">
+  <title id="title">Builds and live releases on 3 Nov</title>
+  <desc id="desc">Local times, not to scale. Build #157 succeeded and went live at 15:19. At 15:23, #158 failed after 15 seconds with a GitHub 429. The app kept running #157 until #159 succeeded and went live at 15:32.</desc>
+  <rect x="1" y="1" width="718" height="358" rx="18" fill="white" stroke="#e5e7eb"/>
+
+  <g text-anchor="start">
+    <text x="22" y="37" font-size="20" font-weight="600">3 Nov</text>
+    <text x="22" y="62" fill="#6b7280">Local time</text>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="20">
+    <text x="213" y="52">15:19</text>
+    <text x="391" y="52">15:23</text>
+    <text x="569" y="52">15:32</text>
+  </g>
+  <path d="M149 76H689m-9-7 9 7-9 7M213 71v10M391 71v10M569 71v10" fill="none" stroke="#6b7280" stroke-width="2"/>
+
+  <g text-anchor="start" font-size="20" font-weight="600">
+    <text x="22" y="157">Builds</text>
+    <text x="22" y="269">Live app</text>
+  </g>
+  <g fill="#15803d">
+    <rect x="138" y="98" width="150" height="104" rx="12" fill="#dcfce7"/>
+    <text x="213" y="143" font-family="ui-monospace, Menlo, monospace" font-size="21" font-weight="600">#157</text>
+    <text x="213" y="171" font-size="19">Succeeded</text>
+    <rect x="494" y="98" width="150" height="104" rx="12" fill="#dcfce7"/>
+    <text x="569" y="143" font-family="ui-monospace, Menlo, monospace" font-size="21" font-weight="600">#159</text>
+    <text x="569" y="171" font-size="19">Succeeded</text>
+  </g>
+  <g fill="#b91c1c">
+    <rect x="300" y="98" width="182" height="104" rx="12" fill="#fee2e2"/>
+    <text x="391" y="132" font-size="20" font-weight="600">#158 failed</text>
+    <text x="391" y="157">after 15 s</text>
+    <text x="391" y="182">GitHub 429</text>
+  </g>
+
+  <path d="M569 202V234" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="6 4"/>
+  <rect x="213" y="234" width="485" height="58" rx="10" fill="#dbeafe"/>
+  <path d="M569 234H688Q698 234 698 244V282Q698 292 688 292H569Z" fill="#1d4ed8"/>
+  <g font-size="19" font-weight="600">
+    <text x="391" y="270" fill="#1d4ed8">#157 live</text>
+    <text x="633.5" y="270" fill="white">#159 live</text>
+  </g>
+  <text x="360" y="335" font-size="20" font-weight="600">Build #158 failed. #157 stayed live.</text>
+</svg>
