@@ -4,10 +4,21 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: monthly
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Europe/Amsterdam
+    # Only offer a release once it has been out for a while, so broken or
+    # malicious releases have time to be caught and pulled first.
+    # Security updates are not delayed: cooldown only applies to version updates.
+    cooldown:
+      default-days: 7
+      semver-patch-days: 3
+      semver-minor-days: 7
+      semver-major-days: 30
     open-pull-requests-limit: 5
     groups:
-      # One PR a month for routine updates. Major versions are left out of the
+      # One PR a week for routine updates. Major versions are left out of the
       # group, so each one gets its own PR.
       minor-and-patch:
         applies-to: version-updates
